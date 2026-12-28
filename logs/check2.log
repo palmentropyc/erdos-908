@@ -1,0 +1,7 @@
+block 1: 16 frequencies, signs found after 1 tries, int g^4 = 2.031, Var psi = 1.000, max quotient in (9) 0.0129
+block 2: 256 frequencies, signs found after 1 tries, int g^4 = 3.058, Var psi = 1.000, max quotient in (9) 0.0143
+block 3: 4096 frequencies, signs found after 1 tries, int g^4 = 3.110, Var psi = 1.000, max quotient in (9) 0.0123
+control without signs: int g^4 = 4985.6 > 12, as it must be
+all signs +1: max |g| = 90.5, truncated on a set of measure 0.00070, (9) holds for q = 2, 3, 4, 7 on 200 shifts (max quotient 0.0995), Var psi = 0.126 < 1/4
+smallest probability P(X >= Q/2) found: 0.3750 >= 1/12
+check2 OK

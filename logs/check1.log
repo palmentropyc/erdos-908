@@ -1,0 +1,8 @@
+seed 0: gap 0.553, kappa 0.00179, rank 1, formulas (6) and (2) hold for all h
+seed 1: gap 0.637, kappa 0.00223, rank 1, formulas (6) and (2) hold for all h
+seed 2: gap 0.595, kappa 0.00220, rank 1, formulas (6) and (2) hold for all h
+seed 3: gap 0.571, kappa 0.00197, rank 1, formulas (6) and (2) hold for all h
+seed 4: gap 0.639, kappa 0.00154, rank 1, formulas (6) and (2) hold for all h
+seed 5: gap 0.626, kappa 0.00195, rank 1, formulas (6) and (2) hold for all h
+control without gap: gap 0.0e+00, rank 10 (> 1, as it must be)
+check1 OK
